@@ -1,0 +1,13 @@
+{
+	"name": "result-node-1",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Minimal Node.js app with a GET / endpoint",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js"
+	},
+	"engines": {
+		"node": ">=18"
+	}
+}
